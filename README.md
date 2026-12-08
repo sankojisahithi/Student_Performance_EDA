@@ -10,6 +10,15 @@ Dataset
 - 33 columns
 - Target variable: G3 (Final Grade)
 
+Dataset Source:
+Paulo Cortez (2008), Student Performance Dataset, UCI Machine Learning Repository.
+
+Dataset DOI: https://doi.org/10.24432/C5TG7T
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+The dataset is used and shared in accordance with its CC BY 4.0 license.
+
 Technologies Used
 
 - Python
